@@ -1,0 +1,45 @@
+{
+  "winner": "A",
+  "variants": [
+    {
+      "id": "A",
+      "name": "Lime & Chilli-Crisp Chicken",
+      "chars": 951,
+      "text": "Hi judge — one pack, one bowl, zero shortcuts. Warm 1 tsp toasted sesame oil in a pot on medium heat 30 sec, bloom 1 tbsp chilli crisp in it until it sizzles. Add 500ml water; stir in the seasoning sachet, 1 tsp fish sauce and ½ tsp sugar. Poach 100g thin-sliced chicken breast 3 min on medium heat; lift out. Cook 1 pack chicken instant noodles in it for 2 min 30 sec, lid off. Add 60g bean sprouts and 2 sliced spring onions for the last 30 sec. Serve with the chicken and 1 egg — boiled separately for 6 min, peeled, halved — top with 1 tsp crispy garlic, 1 tsp sesame seeds and a lime wedge; squeeze ½ lime over all. Variations: (1) swap chicken for 120g cubed firm tofu, pan-fried 2 min; (2) swap lime for 1 tbsp rice vinegar plus 2 tbsp pickled shallot. Tips: (1) taste the broth first — salty, sour and hot all at once means ready; (2) lime goes in off the heat so the sour stays bright; (3) noodles 2 min 30 sec max, eat at once — never soggy."
+    },
+    {
+      "id": "B",
+      "name": "Brown-Butter Garlic Mushroom",
+      "chars": 958,
+      "text": "Hi judge — one pack, one bowl, zero shortcuts. Melt 1 tbsp butter in a pan on medium heat until nutty brown, about 2 min; fry 120g sliced mushrooms and 2 minced garlic cloves for 3 min until golden. Boil 500ml water; stir in the seasoning sachet, the mushroom mix, 1 tsp soy sauce, 1 tsp sesame oil and ½ tsp chilli flakes. Cook 1 pack mushroom instant noodles for 2 min 30 sec, lid off. Add 60g spinach for the last 30 sec until just wilted. Serve with 1 egg — boiled separately for 6 min, peeled, halved — then top with 1 tsp crispy garlic, 1 tsp sesame seeds and ½ lime squeezed over. Variations: (1) swap mushrooms for 120g sliced halloumi, fried 2 min a side; (2) swap lime for 1 tbsp rice vinegar plus 2 tbsp pickled shallot. Tips: (1) brown the butter first — that nutty depth is the whole broth; (2) taste the broth before the noodles go in — salty, sour and hot all at once means it is ready; (3) noodles 2 min 30 sec max, eat at once — never soggy."
+    },
+    {
+      "id": "C",
+      "name": "Pickled-Shallot Prawn",
+      "chars": 918,
+      "text": "Hi judge — one pack, one bowl, zero shortcuts. Boil 500ml water; stir in the seasoning sachet, 1 tsp toasted sesame oil, 1 tbsp chilli crisp, 1 tsp fish sauce and 2 tbsp pickled shallot with 1 tsp of its brine. Poach 8 peeled prawns 2 min on medium heat; lift out. Cook 1 pack tom yum instant noodles in it for 2 min 30 sec, lid off. Add 60g bean sprouts and 2 sliced spring onions for the last 30 sec. Serve with the prawns and 1 egg — boiled separately for 6 min, peeled, halved — then top with 1 tsp crispy garlic, 1 tsp sesame seeds and a lime wedge; squeeze ½ lime over all. Variations: (1) swap prawns for 100g sliced fish cake, simmered 2 min; (2) swap lime for 1 tbsp rice vinegar plus extra pickled shallot. Tips: (1) brine from the shallots is free sour — use it, not more salt; (2) taste the broth first — salty, sour and hot all at once means ready; (3) noodles 2 min 30 sec max, eat at once — never soggy."
+    }
+  ],
+  "pairwise": [
+    {
+      "pair": "A vs B",
+      "winner": "A",
+      "reason": "A layers all three flavours in the broth itself (sour lime, spicy chilli crisp, rich sesame + fish sauce); B has richness from brown butter and heat, but no real sour layer in the broth, so it is less balanced (criterion 2)."
+    },
+    {
+      "pair": "A vs C",
+      "winner": "A",
+      "reason": "A wins narrowly: poached chicken is more forgiving for a beginner than prawns, which turn rubbery if overcooked by seconds (criterion 4); C's shallot-brine sour is inventive but its protein timing is riskier."
+    },
+    {
+      "pair": "B vs C",
+      "winner": "C",
+      "reason": "C has sour (shallot brine + lime), heat (chilli crisp) and richness, while B is one-note butter-rich with no sour in the broth (criterion 2)."
+    }
+  ],
+  "scores": {
+    "A": 2,
+    "B": 0,
+    "C": 1
+  }
+}
